@@ -33,6 +33,7 @@ company used to host repositories remotely.
 
 Here are some resources for learning Git:
 
+* [Interactive Git Simulation](https://learngitbranching.js.org/)
 * [GitHub's Own Learning Resource Page](https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources)
 * [FreeCodeCamp Intro Tutorial 1 Hour](https://www.youtube.com/watch?v=RGOj5yH7evk)
 
